@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Erste Hilfe Kurs Online</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 20px; }
+        h1, h2, h3 { color: #333; }
+        p { margin-bottom: 10px; }
+        .container { max-width: 800px; margin: auto; background: #f9f9f9; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .contact-card { background: white; padding: 20px; margin: 20px 0; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .contact-form { background: white; padding: 20px; border-radius: 8px; margin-top: 20px; }
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; margin-bottom: 5px; font-weight: bold; }
+        .form-group input, .form-group textarea, .form-group select { width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box; }
+        .form-group textarea { height: 120px; resize: vertical; }
+        .btn { background: #dc2626; color: white; padding: 12px 24px; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; }
+        .btn:hover { background: #b91c1c; }
+        .contact-info { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin: 20px 0; }
+        .info-item { text-align: center; }
+        .info-item h3 { color: #dc2626; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Kontakt</h1>
+        <p>Haben Sie Fragen zu unserem Online-Erste-Hilfe-Kurs? Wir sind gerne für Sie da!</p>
+
+        <div class="contact-info">
+            <div class="contact-card">
+                <div class="info-item">
+                    <h3>📧 E-Mail Support</h3>
+                    <p><strong>info@erste-hilfe-kurs-online.de</strong></p>
+                    <p>Antwortzeit: Innerhalb von 24 Stunden</p>
+                    <p>Montag bis Freitag, 9:00 - 17:00 Uhr</p>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <div class="info-item">
+                    <h3>🏢 Unternehmen</h3>
+                    <p><strong>NotfallAkademie Pro</strong></p>
+                    <p>Ein Angebot der Lernakademie Plus</p>
+                    <p>GEDO Marketing LTD</p>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <div class="info-item">
+                    <h3>📍 Adresse</h3>
+                    <p>Akti Oneiron 19</p>
+                    <p>7560 Perviolia</p>
+                    <p>Republic of Cyprus</p>
+                    <p>VAT: CY10419869L</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <h2>Kontaktformular</h2>
+            <p>Nutzen Sie unser Kontaktformular für Ihre Anfrage:</p>
+            
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="name">Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-Mail-Adresse *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Betreff</label>
+                    <select id="subject" name="subject">
+                        <option value="">Bitte wählen...</option>
+                        <option value="technical">Technische Probleme</option>
+                        <option value="access">Zugang / Login-Probleme</option>
+                        <option value="certificate">Teilnahmebescheinigung</option>
+                        <option value="payment">Zahlung / Rechnung</option>
+                        <option value="company">Firmenanfrage</option>
+                        <option value="other">Sonstiges</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Ihre Nachricht *</label>
+                    <textarea id="message" name="message" placeholder="Beschreiben Sie Ihr Anliegen..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="order-email">E-Mail-Adresse der Bestellung (falls abweichend)</label>
+                    <input type="email" id="order-email" name="order-email" placeholder="Falls Sie mit einer anderen E-Mail bestellt haben...">
+                </div>
+
+                <button type="submit" class="btn">Nachricht senden</button>
+            </form>
+
+            <p><small>* Pflichtfelder</small></p>
+        </div>
+
+        <div class="contact-card">
+            <h2>🏢 Firmenanfragen</h2>
+            <p>Sie möchten mehrere Mitarbeiter schulen? Ab 10 Teilnehmern bieten wir spezielle Konditionen:</p>
+            <ul>
+                <li>Sammelrechnungen möglich</li>
+                <li>Individuelle Betreuung</li>
+                <li>Flexible Zahlungsmodalitäten</li>
+                <li>Zentrale Verwaltung der Teilnehmer</li>
+            </ul>
+            <p>Kontaktieren Sie uns für ein unverbindliches Angebot!</p>
+        </div>
+
+        <div class="contact-card">
+            <h2>❓ Häufige Fragen</h2>
+            <p>Bevor Sie uns kontaktieren, schauen Sie gerne in unsere <a href="faq.html" style="color: #dc2626;">FAQ-Sektion</a>. Dort finden Sie Antworten auf die häufigsten Fragen zu:</p>
+            <ul>
+                <li>Zugang und Login</li>
+                <li>Teilnahmebescheinigung</li>
+                <li>Technische Probleme</li>
+                <li>Zahlungsabwicklung</li>
+                <li>Kursinhalte</li>
+            </ul>
+        </div>
+
+        <div class="contact-card">
+            <h2>⚡ Schnelle Hilfe</h2>
+            <p><strong>Für schnelle Hilfe bei häufigen Problemen:</strong></p>
+            <ul>
+                <li><strong>Login-Probleme:</strong> Nutzen Sie die "Passwort vergessen" Funktion</li>
+                <li><strong>E-Mail nicht erhalten:</strong> Prüfen Sie Ihren Spam-Ordner</li>
+                <li><strong>Videos laden nicht:</strong> Versuchen Sie einen anderen Browser</li>
+                <li><strong>Bescheinigung fehlt:</strong> Stellen Sie sicher, dass alle Module abgeschlossen sind</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
+
