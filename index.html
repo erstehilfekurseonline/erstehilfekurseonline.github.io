@@ -20,5 +20,19 @@
   </head>
   <body>
     <div id="root"></div>
+  <div id="live-kauf">Keine neuen Käufe.</div>
+<script>
+async function fetchLastPurchase() {
+  const res = await fetch("/live_kauf.txt?cachebuster=" + Date.now(), { cache: "no-cache" });
+  if (!res.ok) return;
+  const text = await res.text();
+  const lines = text.trim().split("\n");
+  if (lines.length) {
+    document.getElementById("live-kauf").innerText = lines[lines.length - 1];
+  }
+}
+setInterval(fetchLastPurchase, 10000);
+fetchLastPurchase();
+</script>
   </body>
 </html>
