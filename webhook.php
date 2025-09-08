@@ -1,5 +1,5 @@
 <?php
-// live-kauf-webhook.php
+// webhook.php
 $payload = file_get_contents("php://input");
 $data = json_decode($payload, true);
 
