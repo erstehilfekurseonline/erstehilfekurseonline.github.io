@@ -1,0 +1,21 @@
+# robots.txt für https://erstehilfekurseonline.github.io/
+
+User-agent: *
+Allow: /
+
+# (Optional) Ordner/Dateien sperren – nur falls sie in deinem Repo existieren
+Disallow: /drafts/
+Disallow: /private/
+Disallow: /tmp/
+Disallow: /assets/dev/
+Disallow: /tests/
+Disallow: /README.md
+Disallow: /LICENSE
+Disallow: /Gemfile
+Disallow: /Gemfile.lock
+
+# (Optional) 404/Fehlerseiten nicht indexieren – Pfade ggf. anpassen
+Disallow: /404.html
+
+# (Empfohlen) Sitemap, falls vorhanden
+Sitemap: https://erstehilfekurseonline.github.io/sitemap.xml
